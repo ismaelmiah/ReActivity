@@ -17,7 +17,7 @@
     "@types/react-widgets": "^4.4.2",
     "@types/revalidate": "^1.1.2",
     "@types/uuid": "^7.0.3",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "date-fns": "^2.0.0",
     "final-form": "^4.20.0",
     "mobx": "^7.0.3",
